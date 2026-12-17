@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EASE | كورس تعليم الموشن كرافيك من الصفر</title>
+<meta name="description" content="كورس EASE لتعليم الموشن كرافيك من الصفر. الموشن كرافيك صار سهل.">
+<meta name="theme-color" content="#0B0B0F">
+<script>
+  // Applied before first paint: theme, language, direction, js flag.
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      var t = localStorage.getItem('ease-theme');
+      if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t);
+      var l = localStorage.getItem('ease-lang');
+      if (l === 'en') { d.setAttribute('lang', 'en'); d.setAttribute('dir', 'ltr'); }
+    } catch (e) {}
+  })();
+</script>
+<link rel="preload" href="assets/fonts/readex-pro-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2.5 15 8.6 21.7 9.6 16.8 14.3 18 21 12 17.8 6 21 7.2 14.3 2.3 9.6 9 8.6 12 2.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="7" y1="3" x2="7" y2="21"/><line x1="17" y1="3" x2="17" y2="21"/><line x1="2" y1="12" x2="22" y2="12"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></symbol>
+    <symbol id="i-curve" viewBox="0 0 24 24"><path d="M3 19C11 19 13 5 21 5"/><circle cx="3" cy="19" r="1.4"/><circle cx="21" cy="5" r="1.4"/></symbol>
+    <symbol id="i-diamond" viewBox="0 0 24 24"><path d="M12 3l9 9-9 9-9-9z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v5M12 16v5M3 12h5M16 12h5M6 6l3 3M15 15l3 3M18 6l-3 3M9 15l-3 3"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 8.4c.2-.4.5-.4.8-.4l.5 1.2c0 .3-.4.8-.6 1 .6 1.2 1.6 2.2 2.9 2.8.3-.3.6-.8.9-.9l1.3.6c0 .4-.1.9-.5 1.2-.5.5-1.3.5-2.2.1-1.9-.8-3.4-2.3-4.1-4.1-.2-.7 0-1.2.4-1.7z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
+    <symbol id="i-telegram" viewBox="0 0 24 24"><path d="M21 4L3 11l6 2.4L11 20l3.2-4.2L19 19.5z"/><path d="M9 13.4L21 4"/></symbol>
+    <!-- EASE logo: easing curve + wordmark -->
+    <symbol id="i-logo" viewBox="0 0 112 28">
+      <path d="M5 22 C 15 22, 15 6, 27 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="5" cy="22" r="2.6" fill="#C8FF2E"/>
+      <circle cx="27" cy="6" r="2.6" fill="currentColor"/>
+      <text x="40" y="21" font-size="19" font-weight="600" letter-spacing="3" fill="currentColor" style="font-family:'Readex Pro',sans-serif">EASE</text>
+    </symbol>
+    <!-- big easing-curve mark -->
+    <symbol id="i-mark" viewBox="0 0 640 604">
+      <path d="M70 520 C 330 520, 310 84, 570 84" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round"/>
+      <line x1="70" y1="520" x2="190" y2="400" stroke="currentColor" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/>
+      <line x1="570" y1="84" x2="450" y2="204" stroke="currentColor" stroke-width="8" stroke-dasharray="4 18" stroke-linecap="round"/>
+      <circle cx="70" cy="520" r="40" fill="#C8FF2E"/>
+      <circle cx="570" cy="84" r="40" fill="currentColor"/>
+      <rect x="302" y="282" width="40" height="40" rx="6" transform="rotate(45 322 302)" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#courses" data-i18n="skip">تخطَّ إلى الكورس</a>
+
+<header class="bar" id="bar">
+  <div class="bar__in wrap">
+    <a class="logo" href="#top" aria-label="EASE"><svg viewBox="0 0 112 28" aria-hidden="true"><use href="#i-logo"/></svg></a>
+    <nav class="nav" aria-label="القائمة" data-i18n-attr="aria-label:nav_label">
+      <a href="#courses" data-i18n="nav_courses">الكورسات</a>
+      <a href="#contact" data-i18n="nav_contact">اتصلوا بنا</a>
+      <a href="#about" data-i18n="nav_about">من نحن</a>
+    </nav>
+    <div class="bar__end">
+      <button class="theme" type="button" data-theme-toggle aria-label="تبديل المظهر" data-i18n-attr="aria-label:theme_label">
+        <span class="theme__o theme__o--l"><svg class="ic"><use href="#i-sun"/></svg></span>
+        <span class="theme__o theme__o--d"><svg class="ic"><use href="#i-moon"/></svg></span>
+      </button>
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch to English" data-i18n-attr="aria-label:lang_label">
+        <span class="lang__o" data-l="ar">ع</span><span class="lang__o" data-l="en">EN</span>
+      </button>
+      <button class="btn bar__buy" type="button" data-open-course>
+        <svg class="ic"><use href="#i-cart"/></svg><span data-i18n="buy_now">اشترِ الآن</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i>
+      </button>
+      <button class="burger" type="button" aria-label="القائمة" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:nav_label"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav">
+    <a href="#courses"><span data-i18n="nav_courses">الكورسات</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i></a>
+    <a href="#contact"><span data-i18n="nav_contact">اتصلوا بنا</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i></a>
+    <a href="#about"><span data-i18n="nav_about">من نحن</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i></a>
+  </nav>
+  <div class="menu__foot">
+    <button class="lang" type="button" data-lang-toggle aria-label="Switch to English" data-i18n-attr="aria-label:lang_label"><span class="lang__o" data-l="ar">ع</span><span class="lang__o" data-l="en">EN</span></button>
+    <button class="theme" type="button" data-theme-toggle aria-label="تبديل المظهر" data-i18n-attr="aria-label:theme_label">
+      <span class="theme__o theme__o--l"><svg class="ic"><use href="#i-sun"/></svg></span>
+      <span class="theme__o theme__o--d"><svg class="ic"><use href="#i-moon"/></svg></span>
+    </button>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="arcs" aria-hidden="true">
+    <svg class="arcs__svg arcs__svg--d" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+      <g class="arcs__a">
+        <path id="arc-a1" d="M-20 150 A420 420 0 0 1 -20 970"/><path id="arc-a2" d="M-60 240 C 170 310, 320 530, 240 930"/>
+        <circle class="arcdot" r="4.5" opacity="0"><animateMotion dur="26s" begin="0s" repeatCount="indefinite"><mpath href="#arc-a1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="26s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot arcdot--2" r="4.5" opacity="0"><animateMotion dur="26s" begin="-13s" repeatCount="indefinite"><mpath href="#arc-a1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="26s" begin="-13s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot arcdot--2" r="3.5" opacity="0"><animateMotion dur="20s" begin="-7s" repeatCount="indefinite"><mpath href="#arc-a2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="20s" begin="-7s" repeatCount="indefinite"/></circle>
+      </g>
+      <g class="arcs__b">
+        <path id="arc-b1" d="M1460 1010 A380 380 0 0 1 1460 270"/><path id="arc-b2" d="M1500 190 C 1260 330, 1150 570, 1260 930"/>
+        <circle class="arcdot" r="4.5" opacity="0"><animateMotion dur="24s" begin="-4s" repeatCount="indefinite"><mpath href="#arc-b1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="24s" begin="-4s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot arcdot--2" r="4.5" opacity="0"><animateMotion dur="24s" begin="-16s" repeatCount="indefinite"><mpath href="#arc-b1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="24s" begin="-16s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot" r="3.5" opacity="0"><animateMotion dur="19s" begin="-9s" repeatCount="indefinite" keyPoints="1;0" keyTimes="0;1" calcMode="linear"><mpath href="#arc-b2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="19s" begin="-9s" repeatCount="indefinite"/></circle>
+      </g>
+    </svg>
+    <svg class="arcs__svg arcs__svg--m" viewBox="0 0 390 760" preserveAspectRatio="xMidYMin slice">
+      <g class="arcs__a">
+        <path id="arc-m1" d="M-10 230 A245 245 0 0 1 -10 630"/>
+        <circle class="arcdot" r="4" opacity="0"><animateMotion dur="16s" begin="0s" repeatCount="indefinite"><mpath href="#arc-m1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="16s" begin="0s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot arcdot--2" r="3.5" opacity="0"><animateMotion dur="16s" begin="-8s" repeatCount="indefinite"><mpath href="#arc-m1"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="16s" begin="-8s" repeatCount="indefinite"/></circle>
+      </g>
+      <g class="arcs__b">
+        <path id="arc-m2" d="M400 500 A235 235 0 0 1 400 110"/>
+        <circle class="arcdot" r="4" opacity="0"><animateMotion dur="15s" begin="-4s" repeatCount="indefinite"><mpath href="#arc-m2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="15s" begin="-4s" repeatCount="indefinite"/></circle>
+        <circle class="arcdot arcdot--2" r="3.5" opacity="0"><animateMotion dur="15s" begin="-11.5s" repeatCount="indefinite"><mpath href="#arc-m2"/></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.07;0.93;1" dur="15s" begin="-11.5s" repeatCount="indefinite"/></circle>
+      </g>
+    </svg>
+  </div>
+
+  <div class="wrap hero__in">
+    <h1 class="display rv" data-i18n="hero_h1">الموشن كرافيك، <span class="tint">صار <span class="ease-w">سهل<svg class="uline" viewBox="0 0 200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17 C 40 22, 70 6, 104 9 S 168 4, 196 6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></span></span></h1>
+  </div>
+
+  <div class="wrap courses rv" style="--d:.2s" id="courses" aria-live="polite">
+    <article class="course">
+      <div class="win__bar"><span class="dot"></span><span class="win__label" dir="ltr">EASE · COURSE 01</span></div>
+      <button type="button" class="win__media" data-open-course aria-label="EASE">
+        <div class="cover" aria-hidden="true">
+          <div class="cover-glow"></div>
+          <div class="cover-top"><span class="cover-logo" dir="ltr"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 21 C 16 21, 24 3, 37 3" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="3" cy="21" r="2.6" fill="#C8FF2E"/></svg>EASE</span><span class="cover-label">COURSE 01</span></div>
+          <div class="cover-body">
+          <div class="cover-txt">
+            <div class="cover-h" data-i18n="cover_h">كورس <span class="cover-box">موشن</span></div>
+            <ul class="cover-list">
+              <li data-i18n="cover_l1">10 دروس</li>
+              <li data-i18n="cover_l2">سكيلات جاهزة</li>
+              <li data-i18n="cover_l3">برومبتات جاهزة</li>
+              <li data-i18n="cover_l4">من الصفر خطوة بخطوة</li>
+            </ul>
+          </div>
+          <svg class="cover-curve" viewBox="0 0 400 260" preserveAspectRatio="xMidYMid meet">
+            <line x1="20" y1="240" x2="380" y2="240" stroke="rgba(123,97,255,.5)" stroke-width="1"/>
+            <line x1="20" y1="20" x2="380" y2="20" stroke="rgba(123,97,255,.5)" stroke-width="1"/>
+            <line x1="20" y1="240" x2="110" y2="150" stroke="rgba(123,97,255,.55)" stroke-width="1.2" stroke-dasharray="3 4"/>
+            <line x1="380" y1="20" x2="290" y2="110" stroke="rgba(123,97,255,.55)" stroke-width="1.2" stroke-dasharray="3 4"/>
+            <path id="coverPath" d="M20 240 C 150 240, 250 20, 380 20" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="110" cy="150" r="5" fill="#7B61FF"/><circle cx="290" cy="110" r="5" fill="#7B61FF"/>
+            <circle cx="20" cy="240" r="6" fill="#C8FF2E"/><circle cx="380" cy="20" r="6" fill="#fff"/>
+          </svg>
+          </div>
+          <div class="cover-tl">
+            <span class="tl-line"></span><span class="tl-head"></span>
+            <i class="kf" style="--p:6%"></i><i class="kf" style="--p:26%"></i><i class="kf" style="--p:47%"></i><i class="kf" style="--p:68%"></i><i class="kf" style="--p:90%"></i>
+          </div>
+        </div>
+      </button>
+      <div class="course__info">
+        <h2 class="course__title" id="cTitle">كورس EASE لتعليم الموشن</h2>
+        <div class="course__buy">
+          <div class="price"><span class="price__was" id="cWas" hidden></span><b id="cPrice"></b></div>
+          <button type="button" class="btn btn--solid btn--lg" data-open-course>
+            <svg class="ic" aria-hidden="true"><use href="#i-cart"/></svg><span data-i18n="buy_now">اشترِ الآن</span><i class="sq"><svg class="ic arrow" aria-hidden="true"><use href="#i-arrow"/></svg></i>
+          </button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="wrap cta rv" style="--d:.28s">
+    <button class="btn btn--ghost" type="button" data-open-course data-tab="info">
+      <span data-i18n="hero_more">ماذا يوجد داخل الكورس</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i>
+    </button>
+  </div>
+</section>
+
+<!-- RESULTS BAND -->
+<section class="band" id="films">
+  <div class="wrap films">
+    <div class="films__head rv">
+      <h2 class="title" data-i18n="films_title">نتائج الكورس</h2>
+      <p class="h3" data-i18n="films_h">أعمال صنعها <span class="tint">طلابنا بالكورس</span></p>
+      <div class="revband__sum">
+        <button type="button" class="btn btn--solid" data-open-course data-tab="info"><span data-i18n="films_btn">ماذا يوجد داخل الكورس</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i></button>
+      </div>
+    </div>
+    <div class="films__row rv" style="--d:.1s" id="filmsRow"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap split split--rev">
+    <div class="panel panel--mark rv" aria-hidden="true"><svg class="mark" viewBox="0 0 640 604"><use href="#i-mark"/></svg></div>
+    <div class="split__text">
+      <h2 class="title rv" data-i18n="about_title">من نحن</h2>
+      <p class="h2 rv" data-i18n="about_h">EASE: <span class="tint">الموشن كرافيك</span> بأسلوب بسيط</p>
+      <!-- TODO: refine the about text -->
+      <p class="muted rv" data-i18n="about_p1">EASE فريق من العراق يعلّم الموشن كرافيك بأسلوب بسيط وواضح، من الصفر وبدون تعقيد.</p>
+      <p class="muted rv" data-i18n="about_p2">نؤمن أن الحركة الجميلة تُتعلَّم بالتطبيق، لذلك تأتي كل فكرة مع خطوات عملية تبدأ بتطبيقها مباشرة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="rowhead">
+      <div>
+        <h2 class="title rv" data-i18n="contact_title">اتصلوا بنا</h2>
+        <p class="h2 rv" data-i18n="contact_h">راسلنا <span class="tint">متى ما احتجت</span></p>
+      </div>
+    </div>
+    <div class="links" id="links"></div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="wrap closing rv">
+  <svg class="mark" viewBox="0 0 640 604" aria-hidden="true"><use href="#i-mark"/></svg>
+  <h2 class="display" data-i18n="close_h">الموشن كرافيك، <span class="tint">صار سهل</span></h2>
+  <button class="btn btn--solid" type="button" data-open-course>
+    <svg class="ic"><use href="#i-cart"/></svg><span data-i18n="buy_now">اشترِ الآن</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i>
+  </button>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__top">
+      <a class="logo logo--lg" href="#top" aria-label="EASE"><svg viewBox="0 0 112 28" aria-hidden="true"><use href="#i-logo"/></svg></a>
+      <p class="foot__tag" data-i18n="foot_tag">تعلّم الموشن كرافيك من الصفر</p>
+    </div>
+    <div class="foot__cols">
+      <div>
+        <h4 data-i18n="foot_site">الموقع</h4>
+        <a href="#courses" data-i18n="nav_courses">الكورسات</a>
+        <a href="#about" data-i18n="nav_about">من نحن</a>
+        <a href="#contact" data-i18n="nav_contact">اتصلوا بنا</a>
+      </div>
+      <div>
+        <h4 data-i18n="foot_contact">تواصل</h4>
+        <a data-wa="question" target="_blank" rel="noopener"><span data-i18n="contact_wa">واتساب</span> · <span dir="ltr" data-wa-show></span></a>
+      </div>
+      <div>
+        <h4 data-i18n="foot_pay">طرق الدفع</h4>
+        <div class="paystrip" id="paystrip"></div>
+      </div>
+    </div>
+    <div class="foot__end">
+      <p class="legal">© <span data-year>2026</span> EASE. <span data-i18n="foot_rights">جميع الحقوق محفوظة.</span></p>
+      <div class="foot__tog">
+        <button class="lang" type="button" data-lang-toggle aria-label="Switch to English" data-i18n-attr="aria-label:lang_label"><span class="lang__o" data-l="ar">ع</span><span class="lang__o" data-l="en">EN</span></button>
+        <button class="theme" type="button" data-theme-toggle aria-label="تبديل المظهر" data-i18n-attr="aria-label:theme_label">
+          <span class="theme__o theme__o--l"><svg class="ic"><use href="#i-sun"/></svg></span>
+          <span class="theme__o theme__o--d"><svg class="ic"><use href="#i-moon"/></svg></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- COURSE DIALOG (content is built by site.js) -->
+<dialog class="vbox" id="vbox" aria-label="Video">
+  <button type="button" class="vbox__x" data-vclose aria-label="إغلاق" data-i18n-attr="aria-label:close"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg></button>
+  <video controls playsinline preload="none"></video>
+</dialog>
+<dialog class="sheet sheet--course" id="dlg" aria-label="EASE">
+  <header class="sheet__head">
+    <div class="sheet__title"><span class="dot"></span><span dir="ltr">EASE · COURSE 01</span></div>
+    <button type="button" class="x" data-close aria-label="إغلاق" data-i18n-attr="aria-label:close"><svg class="ic"><use href="#i-x"/></svg></button>
+  </header>
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" data-tab="pay" data-i18n="tab_pay">الدفع</button>
+    <button type="button" role="tab" data-tab="info" data-i18n="tab_info">عن الكورس</button>
+    <button type="button" role="tab" data-tab="reviews" data-i18n="tab_reviews">آراء الطلاب</button>
+  </div>
+  <div class="sheet__body" tabindex="-1">
+    <section class="pay" data-panel="pay">
+      <div class="seg">
+        <button type="button" data-region="out" data-i18n="pay_out">الدفع خارج العراق</button>
+        <button type="button" data-region="iq" data-i18n="pay_iq">الدفع داخل العراق</button>
+      </div>
+      <p class="pay__pick muted" data-i18n="pay_pick">اختر مكان وجودك لعرض طرق الدفع.</p>
+      <div class="pay__body" hidden></div>
+    </section>
+    <section data-panel="info" hidden>
+      <div class="cd__top">
+        <div><h2 class="h2" id="dTitle"></h2><p class="lead" id="dAbout"></p></div>
+        <figure class="cd__shot">
+          <div class="play-card" id="playCard">
+            <p class="play-cap" data-i18n="ph_cap">جرّب بنفسك: هذا هو الـ easing</p>
+            <svg class="graph" id="graph" viewBox="0 0 320 320" role="img">
+              <g id="grid"></g>
+              <line id="h1line" class="g-handle"/><line id="h2line" class="g-handle"/>
+              <path id="curvePath" class="g-curve" fill="none"/>
+              <circle id="h1dot" class="g-hdot" r="5.5"/><circle id="h2dot" class="g-hdot" r="5.5"/>
+              <circle id="p0dot" class="g-end" r="4"/><circle id="p1dot" class="g-end" r="4"/>
+              <circle id="runDot" class="g-run" r="6"/>
+            </svg>
+            <div class="track" id="track" aria-hidden="true"><span class="track-line"></span><span class="ball" id="ball"></span></div>
+            <div class="pills" id="pills" role="group"></div>
+          </div>
+        </figure>
+      </div>
+      <h3 class="cd__h" data-i18n="get_h">ما ستحصل عليه</h3>
+      <ul class="gets" id="gets"></ul>
+      <h3 class="cd__h" data-i18n="need_h">ما تحتاجه</h3>
+      <ul class="needs" id="needs"></ul>
+    </section>
+    <section data-panel="reviews" hidden></section>
+  </div>
+  <footer class="sheet__foot" hidden>
+    <div class="price price--row"><small data-i18n="price">السعر</small><b id="fPrice"></b></div>
+    <button type="button" class="btn btn--solid btn--lg" data-to-pay><svg class="ic"><use href="#i-cart"/></svg><span data-i18n="buy_now">اشترِ الآن</span><i class="sq"><svg class="ic arrow"><use href="#i-arrow"/></svg></i></button>
+  </footer>
+</dialog>
+
+<noscript><p class="wrap lead" style="text-align:center">كورس EASE لتعليم الموشن كرافيك: <span dir="ltr">25$</span>. للشراء راسلنا على واتساب: <span dir="ltr">+964 773 232 3349</span></p></noscript>
+
+<script src="assets/js/data.js"></script>
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
